@@ -9,7 +9,7 @@
 - **fix ( :bug: )** : API 스펙 변경 등으로 코드수정이 필요할 때, 오류 발생을 고칠 때
 - **refactory ( :recycle: )** : architecture 변경작업, ktlint 등의 컨벤션검사로 유발된 수정사항
 - **resource ( :lipstick: )** : 글자, 색상, style 등과 관련된 리소스 파일들 추가할 때
-- **gradle ( :heavy_plus_sign: / :heavy_minus_sign )** : gradle 관련된 의존성 추가 및 제거
+- **gradle ( :heavy_plus_sign: / :heavy_minus_sign: )** : gradle 관련된 의존성 추가 및 제거
 - **move ( :truck: )** : 파일 경로 이동
 - **delete ( :fire: )** : 코드/리소스 등이 더 이상 필요없어서 제거해야 할 때
 - **readme ( :memo: )** : readme 파일 수정 시
