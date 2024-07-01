@@ -3,6 +3,14 @@
 - 마지막 줄 개행 적용합니다
 - Composable 함수에서 modifier 는 첫번째 paramter 로 선언합니다
 - 기타 Convention 은 **ktlint 정책**을 따릅니다
+- Composable 함수의 parameter 정의 순서는 다음과 같습니다.
+  1. modifier
+  2. 필수 parameter
+  3. 필수 lambda
+  4. default 값이 있는 parameter
+  5. default 값이 있는 lambda
+
+요거 말하는거 맞나..?! 
 
 ## Gitmoji
 - **feature ( :sparkles: )** : 기능 개발 내용
