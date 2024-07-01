@@ -10,7 +10,6 @@
   4. default 값이 있는 parameter
   5. default 값이 있는 lambda
 
-요거 말하는거 맞나..?! 
 
 ## Gitmoji
 - **feature ( :sparkles: )** : 기능 개발 내용
